@@ -1,0 +1,68 @@
+*{
+    box-sizing: border-box;
+    font-family: "Saira", sans-serif;
+    font-weight: 500;
+    margin: 0px;
+
+}
+body{
+    background-image: linear-gradient(#fefae0, #778da9);
+}
+.header{
+    text-align: center;
+    background-image: url(Images/boat2.jpg);
+    background-size:cover ;
+    height: 400px;
+    align-content: center;
+    font-size:larger;
+    color:black ;
+
+    border-radius: 0px 0px 20px 20px;
+}
+.paris-card img, .pyr-card img{
+    width: 450px;
+    height: 370px;
+}
+
+.cards{
+    display: flex;
+    justify-content: center;
+    gap: 20px; 
+    flex-wrap: wrap;      
+}
+
+.he2 {
+    text-align: center;
+    width: 100%;
+    display: block; 
+}
+.paris-card, .pyr-card {
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+    width: 450px;
+    border-radius: 20px;
+    background-color: #82b5cb;
+ 
+}
+
+.btn{
+    display: flex;
+    justify-content: center;
+    margin: 30px 0px;
+}
+button{
+    padding: 15px 20px;
+    border-radius: 5px;
+    background-color: #e5e5e5;
+    font-size: large;
+    border-color: rgb(183, 183, 183);
+    text-shadow: 1px 1px 1px #b1b1b1;
+    box-shadow: 1px 1px 1px black;
+}
+
+.footer{
+    text-align: center;
+    font-size: large;
+}
